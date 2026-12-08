@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  Kidern Café Official Website | TechSphere Systems
+  Developer: Nasolo Babirye Rebecca (Lead Web Developer) | Reg. No: 2026-b221-31431
+  -->
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the layout follow the width of the phone screen -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kidern Café | Café on Market Street, Masaka</title>
+  <meta name="description" content="Explore the Kidern Café menu, find a meal and prepare an order. Market Street, Masaka, Uganda.">
+  <meta name="theme-color" content="#173C32">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/meal-finder.js" defer></script>
+</head>
+<body>
+  <!-- Lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="44" height="52">
+        <span><strong>Kidern Café</strong><small>Market Street · Masaka</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu &#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="status-bar">
+      <!-- Filled in by main.js from the verified opening hours -->
+      <p class="container" data-status role="status">Opening hours awaiting client confirmation.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Market Street, Masaka</p>
+          <h1>Find your next favourite <em>on Market Street.</em></h1>
+          <p class="lead">Explore the Kidern Café menu, get a suggestion that suits your taste and budget, and prepare your order before you get in touch.</p>
+          <p class="actions"><a class="btn btn-gold" href="menu.html">Explore the menu</a>
+          <a class="btn btn-line-light" href="#finder">Find me a meal</a></p>
+        </div>
+        <figure class="arch">
+          <img src="images/hero.jpg" alt="Three friends laughing over drinks at an outdoor café table" width="720" height="864">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container narrow center">
+        <p class="eyebrow">Welcome</p>
+        <h2 id="intro-title">A café on Market Street</h2>
+        <p>At Kidern Café, great food starts with a conducive environment. Located in Masaka city, we bring together quick snacks and a lively, relaxed space where everyone feels at home. Whether you’re stopping in for our signature Rolex or gathering with friends over drinks, every plate is made fresh to order. Pull up a chair—we’re glad you’re here.</p>
+        <p>Find us opposite Equity Bank on Market Street, Masaka.</p>
+      </div>
+    </section>
+
+    <section class="section tint" aria-labelledby="featured-title">
+      <div class="container">
+        <p class="eyebrow">From the menu</p>
+        <h2 id="featured-title">Featured meals</h2>
+        <p class="notice" data-demo><strong>Demonstration menu.</strong> The dishes and prices shown are test placeholders, not Kidern Café's menu. They will be replaced when the client supplies verified information.</p>
+        <div id="featured-list" class="card-grid" aria-live="polite"></div>
+        <noscript><p class="notice">Please enable JavaScript to use this feature.</p></noscript>
+        <p class="actions"><a class="btn btn-green" href="menu.html">See the full menu</a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <p class="eyebrow">Why start here</p>
+        <h2 id="why-title">Reasons to choose Kidern Café</h2>
+        <ol class="reasons">
+          <li><h3>Good customer care</h3><p>Warm, attentive service for every guest.</p></li>
+          <li><h3>Conducive environment</h3><p>A lively, relaxed space where everyone feels at home.</p></li>
+          <li><h3>Good meals</h3><p>Fresh food, snacks and drinks, made to order.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="finder" class="section band" aria-labelledby="finder-title">
+      <div class="container">
+        <p class="eyebrow">Signature feature</p>
+        <h2 id="finder-title">Smart Meal Finder</h2>
+        <p>Tell us what you feel like and what you would like to spend.</p>
+        <form id="finder-form" class="finder">
+          <div class="field">
+            <label for="finder-category">Category</label>
+            <select id="finder-category" name="category"><option value="any">Any category</option></select>
+          </div>
+          <div class="field">
+            <label for="finder-taste">Preference</label>
+            <select id="finder-taste" name="taste"><option value="any">No preference</option></select>
+          </div>
+          <div class="field">
+            <label for="finder-budget">Budget per item</label>
+            <select id="finder-budget" name="budget">
+              <option value="any">Any budget</option>
+              <option value="10000">Up to UGX 10,000</option>
+              <option value="25000">Up to UGX 25,000</option>
+              <option value="30000">Up to UGX 30,000</option>
+            </select>
+          </div>
+          <button class="btn btn-gold" type="submit">Recommend meals</button>
+        </form>
+        <p id="finder-message" class="finder-message" role="status"></p>
+        <div id="finder-results" class="card-grid"></div>
+        <noscript><p class="notice">Please enable JavaScript to use this feature.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="promo-title">
+      <div class="container promo">
+        <div>
+          <p class="eyebrow">For our customers</p>
+          <h2 id="promo-title">Build your order before you call</h2>
+          <p>Pick items, set quantities and prepare a clear order message. The café must still confirm availability, price and your order.</p>
+          <p><strong>Monday offer:</strong> buy 2 pizzas and get 1 free, every Monday.</p>
+        </div>
+        <a class="btn btn-green" href="menu.html#order">Start an order</a>
+      </div>
+    </section>
+
+    <section class="section band" aria-labelledby="cta-title">
+      <div class="container narrow center">
+        <h2 id="cta-title">Questions before you visit?</h2>
+        <p>Send the café a message or look up directions.</p>
+        <p class="actions"><a class="btn btn-gold" href="contact.html">Contact the café</a>
+        <a class="btn btn-line-light" href="menu.html">Open the menu</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h2>Kidern Café</h2>
+        <address>Opposite Equity Bank, Market Street, Masaka, Uganda</address>
+      </section>
+      <section>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>Telephone: <span data-biz="phone">Awaiting client confirmation</span></p>
+        <p>Email: <span data-biz="email">Awaiting client confirmation</span></p>
+      </section>
+    </div>
+    <p class="container small">&copy; <span data-year>2026</span> Kidern Café. Website by TechSphere Systems. Developed by Nassolo Babirye Rebecca (Reg. No: 2026-b221-31431).</p>
+  </footer>
+</body>
+</html>

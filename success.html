@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  Kidern Café Official Website | TechSphere Systems
+  Developer: Nasolo Babirye Rebecca (Lead Web Developer) | Reg. No: 2026-b221-31431
+  -->
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the layout follow the width of the phone screen -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Message Sent | Kidern Café</title>
+  <meta name="description" content="Your message to Kidern Café was submitted.">
+  <meta name="theme-color" content="#173C32">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="44" height="52">
+        <span><strong>Kidern Café</strong><small>Market Street · Masaka</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu &#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="status-bar">
+      <!-- Filled in by main.js from the verified opening hours -->
+      <p class="container" data-status role="status">Opening hours awaiting client confirmation.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container narrow center">
+        <h1>Thank you</h1>
+        <p class="lead">Your message was submitted. This is not an order confirmation.</p>
+        <p class="actions"><a class="btn btn-green" href="index.html">Back to home</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h2>Kidern Café</h2>
+        <address>Opposite Equity Bank, Market Street, Masaka, Uganda</address>
+      </section>
+      <section>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>Telephone: <span data-biz="phone">Awaiting client confirmation</span></p>
+        <p>Email: <span data-biz="email">Awaiting client confirmation</span></p>
+      </section>
+    </div>
+    <p class="container small">&copy; <span data-year>2026</span> Kidern Café. Website by TechSphere Systems. Developed by Nassolo Babirye Rebecca (Reg. No: 2026-b221-31431).</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  Kidern Café Official Website | TechSphere Systems
+  Developer: Nasolo Babirye Rebecca (Lead Web Developer) | Reg. No: 2026-b221-31431
+
+-->
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the layout follow the width of the phone screen -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and Directions | Kidern Café</title>
+  <meta name="description" content="Send Kidern Café a message and find directions to Market Street, Masaka.">
+  <meta name="theme-color" content="#173C32">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="44" height="52">
+        <span><strong>Kidern Café</strong><small>Market Street · Masaka</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu &#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="status-bar">
+      <!-- Filled in by main.js from the verified opening hours -->
+      <p class="container" data-status role="status">Opening hours awaiting client confirmation.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Talk to the café</h1>
+        <p class="lead">Send a message, or visit us opposite Equity Bank on Market Street.</p>
+      </div>
+    </section>
+
+    <div class="container contact-layout section">
+      <section aria-labelledby="form-title">
+        <h2 id="form-title">Send a message</h2>
+        <!-- Messages are sent by Formspree to the café's email. Replace YOUR_FORM_ID with the ID from your Formspree form. -->
+        <form id="contact-form" name="contact" method="POST" action="https://formspree.io/f/xwveqwpe">
+        
+          <p class="honeypot"><label>Leave this field empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required maxlength="60">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="100">
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Telephone <span class="small">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20">
+            <p class="error" id="phone-error"></p>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" required maxlength="100">
+            <p class="error" id="subject-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required minlength="10" maxlength="1000"></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <p class="small">Your details are sent to the café only so it can reply.</p>
+          <button class="btn btn-green" type="submit">Send message</button>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </section>
+
+      <aside class="panel" aria-labelledby="visit-title">
+        <h2 id="visit-title">Visit or call</h2>
+        <h3>Location</h3>
+        <address>Kidern Café, opposite Equity Bank, Market Street, Masaka, Uganda</address>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Kidern+Cafe+opposite+Equity+Bank+Market+Street+Masaka+Uganda" target="_blank" rel="noopener">Search for directions on Google Maps (opens a new tab)</a></p>
+        <p class="small">Exact map pin awaiting client confirmation.</p>
+        <h3>Telephone</h3><p data-biz="phone">Awaiting client confirmation</p>
+        <h3>Email</h3><p data-biz="email">Awaiting client confirmation</p>
+        <h3>WhatsApp</h3><p data-biz="whatsapp">Awaiting client approval</p>
+        <h3>Opening hours <span class="small">(East Africa Time)</span></h3>
+        <table class="hours"><caption class="visually-hidden">Opening hours by day</caption><tbody id="hours-body">
+          <tr><th scope="row">All days</th><td>Awaiting client confirmation</td></tr>
+        </tbody></table>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h2>Kidern Café</h2>
+        <address>Opposite Equity Bank, Market Street, Masaka, Uganda</address>
+      </section>
+      <section>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>Telephone: <span data-biz="phone">Awaiting client confirmation</span></p>
+        <p>Email: <span data-biz="email">Awaiting client confirmation</span></p>
+      </section>
+    </div>
+    <p class="container small">&copy; <span data-year>2026</span> Kidern Café. Website by TechSphere Systems. Developed by Nassolo Babirye Rebecca (Reg. No: 2026-b221-31431).</p>
+  </footer>
+</body>
+</html>

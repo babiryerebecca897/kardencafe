@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  Kidern Café Official Website | TechSphere Systems
+  Developer: Nasolo Babirye Rebecca (Lead Web Developer) | Reg. No: 2026-b221-31431
+  -->
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the layout follow the width of the phone screen -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu and Order Builder | Kidern Café</title>
+  <meta name="description" content="Browse the Kidern Café menu, set quantities and see an estimated subtotal.">
+  <meta name="theme-color" content="#173C32">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/order-builder.js" defer></script>
+</head>
+<body>
+  <!-- Lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="44" height="52">
+        <span><strong>Kidern Café</strong><small>Market Street · Masaka</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu &#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="status-bar">
+      <!-- Filled in by main.js from the verified opening hours -->
+      <p class="container" data-status role="status">Opening hours awaiting client confirmation.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Kidern Café</p>
+        <h1>Our menu</h1>
+        <p class="lead">Choose a category, add items and watch your order take shape.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="container">
+        <h2 id="how-title">How to order</h2>
+        <ol class="reasons">
+          <li><h3>Add items</h3><p>Press “Add to order” on anything you would like.</p></li>
+          <li><h3>Check your slip</h3><p>Adjust quantities or remove items. The total is an estimate.</p></li>
+          <li><h3>Send and wait</h3><p>Prepare the message and send it yourself. Your order is only confirmed when the café replies.</p></li>
+        </ol>
+        <p class="notice"><strong>Monday offer:</strong> buy 2 pizzas and get 1 free, every Monday.</p>
+        <p class="notice" data-demo><strong>Demonstration menu.</strong> The dishes and prices shown are test placeholders, not Kidern Café's menu. They will be replaced when the client supplies verified information.</p>
+      </div>
+    </section>
+
+    <div class="container order-layout">
+      <section aria-labelledby="items-title">
+        <h2 id="items-title">Choose your items</h2>
+        <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+        <div id="menu-list" class="card-grid"></div>
+        <noscript><p class="notice">Please enable JavaScript to use this feature.</p></noscript>
+      </section>
+
+      <aside id="order" class="slip" aria-labelledby="order-title">
+        <h2 id="order-title">Your order</h2>
+        <p id="order-empty">Your order is empty. Add an item to begin.</p>
+        <ul id="order-items" class="order-items"></ul>
+        <p class="total"><span>Estimated subtotal</span> <strong id="order-total">UGX 0</strong></p>
+        <p class="small">Estimate only. Delivery around town costs UGX 2,000. The café confirms the final price.</p>
+        <form id="order-form" novalidate>
+          <div class="field">
+            <label for="order-name">Your name</label>
+            <input id="order-name" name="name" type="text" autocomplete="name" maxlength="60">
+          </div>
+          <div class="field">
+            <label for="order-note">Note (optional)</label>
+            <textarea id="order-note" name="note" rows="2" maxlength="200"></textarea>
+          </div>
+          <p id="order-error" class="error" role="alert"></p>
+          <button class="btn btn-green btn-block" type="submit">Prepare order message</button>
+        </form>
+        <div id="order-output" hidden>
+          <p class="notice"><strong>Not sent yet.</strong> This message is only prepared. The café has not received or confirmed your order.</p>
+          <label for="order-message">Prepared message</label>
+          <textarea id="order-message" rows="9" readonly></textarea>
+          <button id="copy-order" class="btn btn-gold btn-block" type="button">Copy message</button>
+          <a id="whatsapp-order" class="btn btn-green btn-block" target="_blank" rel="noopener" hidden>Open in WhatsApp</a>
+          <p id="channel-note" class="small" role="status"></p>
+        </div>
+      </aside>
+    </div>
+    <p class="jump"><a class="btn btn-gold" href="#order">View order (<span id="order-count">0</span>)</a></p>
+
+    <section class="section band" aria-labelledby="cta-title">
+      <div class="container narrow center">
+        <h2 id="cta-title">Need help choosing?</h2>
+        <p>Ask the café about ingredients, allergies and availability before ordering.</p>
+        <p class="actions"><a class="btn btn-gold" href="contact.html">Contact the café</a>
+        <a class="btn btn-line-light" href="menu.html">Open the menu</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h2>Kidern Café</h2>
+        <address>Opposite Equity Bank, Market Street, Masaka, Uganda</address>
+      </section>
+      <section>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>Telephone: <span data-biz="phone">Awaiting client confirmation</span></p>
+        <p>Email: <span data-biz="email">Awaiting client confirmation</span></p>
+      </section>
+    </div>
+    <p class="container small">&copy; <span data-year>2026</span> Kidern Café. Website by TechSphere Systems. Developed by Nassolo Babirye Rebecca (Reg. No. 2600503389).</p>
+  </footer>
+</body>
+</html>

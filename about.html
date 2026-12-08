@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  Kidern Café Official Website | TechSphere Systems
+  Developer: Nasolo Babirye Rebecca (Lead Web Developer) | Reg. No: 2026-b221-31431
+-->
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the layout follow the width of the phone screen -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | Kidern Café, Masaka</title>
+  <meta name="description" content="About Kidern Café on Market Street, Masaka, Uganda.">
+  <meta name="theme-color" content="#173C32">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="44" height="52">
+        <span><strong>Kidern Café</strong><small>Market Street · Masaka</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu &#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="status-bar">
+      <!-- Filled in by main.js from the verified opening hours -->
+      <p class="container" data-status role="status">Opening hours awaiting client confirmation.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">About us</p>
+        <h1>The story behind the counter</h1>
+        <p class="lead">Kidern Café is a business on Market Street, Masaka, Uganda.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <figure class="arch">
+          <img src="images/about.jpg" alt="The café front in the evening, with lit windows and tables outside" width="720" height="864" loading="lazy">
+        </figure>
+        <div class="stack">
+        <article class="panel" aria-labelledby="bg">
+          <h2 id="bg">Business background</h2>
+          <p>Kidern Café is run by Matovu Musa and opened in January 2026. We serve fresh food, snacks and drinks.</p>
+        </article>
+        <article class="panel" aria-labelledby="story">
+          <h2 id="story">Our story</h2>
+          <p class="pending">Awaiting the business story from the client.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container three">
+        <article class="panel" aria-labelledby="mission">
+          <h2 id="mission">Mission</h2>
+          <p>Our mission is to bring Masaka together over honest, scratch-made pizza served with genuine warmth. We strive to be a welcoming gathering place where every guest feels like family and leaves happier than when they arrived.</p>
+        </article>
+        <article class="panel" aria-labelledby="values">
+          <h2 id="values">Values</h2>
+          <ul>
+            <li><strong>Radical Hospitality:</strong> We treat every guest like a welcomed friend in our home: warm, attentive and never rushed.</li>
+            <li><strong>Obsession with Freshness:</strong> If it isn’t fresh, flavorful and made with care, it doesn’t leave our kitchen.</li>
+            <li><strong>Team Above Ego:</strong> From the dishwasher to the head chef, every role matters. We support each other when the tickets pile up.</li>
+            <li><strong>Community Roots:</strong> We source locally whenever possible and actively give back to the neighborhood that sustains us.</li>
+          </ul>
+        </article>
+        <article class="panel" aria-labelledby="experience">
+          <h2 id="experience">Customer experience</h2>
+          <p><strong>Delivery:</strong> we deliver around town for UGX 2,000.</p>
+          <p class="pending">Seating, takeaway and payment methods awaiting client confirmation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container center">
+        <h2>What sets us apart</h2>
+        <ol class="reasons">
+          <li><h3>Prep-to-plate speed</h3><p>Our kitchen is set up to serve fresh, hot meals in under 10 minutes.</p></li>
+          <li><h3>Easy ordering</h3><p>Choose your items on this website and send your order to the café on WhatsApp.</p></li>
+          <li><h3>Easy to find</h3><p>We are opposite Equity Bank on Market Street, Masaka.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section band" aria-labelledby="cta-title">
+      <div class="container narrow center">
+        <h2 id="cta-title">Come and say hello</h2>
+        <p>Find us opposite Equity Bank on Market Street, Masaka.</p>
+        <p class="actions"><a class="btn btn-gold" href="contact.html">Contact the café</a>
+        <a class="btn btn-line-light" href="menu.html">Open the menu</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section>
+        <h2>Kidern Café</h2>
+        <address>Opposite Equity Bank, Market Street, Masaka, Uganda</address>
+      </section>
+      <section>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>Telephone: <span data-biz="phone">Awaiting client confirmation</span></p>
+        <p>Email: <span data-biz="email">Awaiting client confirmation</span></p>
+      </section>
+    </div>
+    <p class="container small">&copy; <span data-year>2026</span> Kidern Café. Website by TechSphere Systems. Developed by Nassolo Babirye Rebecca (Reg. No: 2026-b221-31431).</p>
+  </footer>
+</body>
+</html>
